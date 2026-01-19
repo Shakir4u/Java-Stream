@@ -1,0 +1,30 @@
+[
+  {
+    "id": "T1001",
+    "department": "Finance",
+    "status": "SUCCESS",
+    "executionTime": "1200",
+    "executedAt": "2025-12-01T10:15:30"
+  },
+  {
+    "id": "T1002",
+    "department": "Finance",
+    "status": "FAILED",
+    "executionTime": "5000",
+    "executedAt": "2025-12-01T10:20:30"
+  },
+  {
+    "id": "T1003",
+    "department": "HR",
+    "status": "SUCCESS",
+    "executionTime": "800",
+    "executedAt": "2025-12-01T11:00:00"
+  },
+  {
+    "id": "T1004",
+    "department": "Finance",
+    "status": "SUCCESS",
+    "executionTime": "3000",
+    "executedAt": "2025-12-01T11:10:00"
+  }
+]
