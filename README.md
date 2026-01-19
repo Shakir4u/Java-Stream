@@ -25,3 +25,10 @@ This project requires **Jackson** libraries:
 - `jackson-databind`
 - `jackson-annotations`
 
+
+- [Task 1: Print all FAILED tasks](#task-1-basic)
+- [Task 2: Calculate average execution time per department](#task-2-intermediate)
+- [Task 3: Find slowest SUCCESS task](#task-3-intermediate)
+- [Task 4: Count tasks executed per hour](#task-4-senior)
+- [Task 5: Identify performance outliers](#task-5-lead-level)
+
